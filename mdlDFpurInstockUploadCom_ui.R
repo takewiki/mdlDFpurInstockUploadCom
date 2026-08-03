@@ -10,7 +10,8 @@ tabItem(tabName = "mdlDFpurInstockUploadCom",
                                     #begin----
                                     #uiComponent seperated by comma (,)
                                     
-                                    mdlDFpurInstockUploadUI::purInstockUI()
+                                    mdlDFpurInstockUploadUI::purInstockUI(),
+                                    mdlDFpurInstockUploadUI::NoMaterialUI()
                                      
                                     
                                     
